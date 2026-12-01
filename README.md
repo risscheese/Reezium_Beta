@@ -271,6 +271,11 @@ cd Reezium_Beta
 
 # Install dependencies
 pip install -r requirements.txt
+
+or
+
+In Linux
+python3 -m pip install flask psutil requests scikit-learn 
 ```
 
 ### Dependencies
