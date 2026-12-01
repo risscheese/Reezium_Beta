@@ -612,6 +612,3 @@ This tool is intended for **authorized forensic investigations, security researc
 
 ---
 
-## 📄 License
-
-This project is licensed under the **MIT License** — see [LICENSE](LICENSE) for the full text.
